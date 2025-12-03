@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Project Path="AvaloniaApplication1.Android/AvaloniaApplication1.Android.csproj" />
+  <Project Path="AvaloniaApplication1.Browser/AvaloniaApplication1.Browser.csproj" />
+  <Project Path="AvaloniaApplication1.Desktop/AvaloniaApplication1.Desktop.csproj" />
+  <Project Path="AvaloniaApplication1.iOS/AvaloniaApplication1.iOS.csproj" />
+  <Project Path="AvaloniaApplication1/AvaloniaApplication1.csproj" />
+</Solution>
